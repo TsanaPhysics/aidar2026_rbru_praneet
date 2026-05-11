@@ -1,5 +1,7 @@
 <!-- Animated Background -->
 <div class="animated-bg">
+    <div class="thorn-grid"></div>
+    <div class="thorn-pattern"></div>
     <div class="gradient-orb orb-1"></div>
     <div class="gradient-orb orb-2"></div>
     <div class="gradient-orb orb-3"></div>
@@ -14,8 +16,12 @@
                 <span>Digital Agriculture Innovation</span>
             </div>
             <h1 class="hero-title">
-                <span class="gradient-text"><?php echo $lang['hero_title']; ?></span><br>
-                <!-- <span class="highlight-text">เกษตรดิจิทัล</span> -->
+                <div class="line-1">
+                    <span class="gradient-text"><?php echo $lang['hero_title_1']; ?><span class="x-small">x</span></span>
+                </div>
+                <div class="line-2">
+                    <span class="sub-line"><?php echo $lang['hero_title_2']; ?></span>
+                </div>
             </h1>
             <h2 class="hero-subtitle">
                 <?php echo $lang['hero_subtitle']; ?>

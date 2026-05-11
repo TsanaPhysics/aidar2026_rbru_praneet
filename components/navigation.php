@@ -6,13 +6,13 @@
             <div class="brand-text">
                 <a href="index.php" class="nav-link active" style="padding: 0;">
                 <div class="brand-name">RBRU-Praneet</div>
-                <div class="brand-subtitle">Digital Agri-Innovation</div>
+                <div class="brand-subtitle">AIDA xAI Center</div>
                 </a>
             </div>
         </div>
         <ul class="nav-links">
             <li><a href="index.php" class="nav-link active"><?php echo $lang['nav_home']; ?></a></li>
-            <li><a href="plan.php" class="nav-link"><?php echo $lang['nav_docs']; ?></a></li>
+
             
             <!-- Workshop Dropdown -->
             <li class="has-dropdown-wrapper">
@@ -25,6 +25,7 @@
                         <li><a href="virtual-lab.php" class="dropdown-item"><span class="item-icon">🎮</span> Digital Twin Lab</a></li>
                         <li><a href="showcase.php" class="dropdown-item"><span class="item-icon">🚀</span> <?php echo $lang['nav_workshop_4']; ?></a></li>
                         <li><a href="index.php#activities" class="dropdown-item"><span class="item-icon">📌</span> <?php echo $lang['nav_activities']; ?></a></li>
+                        <li><a href="plan.php" class="dropdown-item"><span class="item-icon">📄</span> <?php echo $lang['nav_docs']; ?></a></li>
                     </ul>
                 </div>
             </li>

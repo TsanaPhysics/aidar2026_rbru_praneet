@@ -7,12 +7,12 @@
                     <div class="logo-icon">🌾</div>
                     <div class="brand-text">
                         <div class="brand-name">RBRU-Praneet</div>
-                        <div class="brand-subtitle">Digital Agri-Innovation Center</div>
+                        <div class="brand-subtitle">AIDA xAI Center</div>
                     </div>
                 </div>
                 <p class="footer-description">
-                    ศูนย์พัฒนานวัตกรรมเกษตรดิจิทัล<br>
-                    รำไพพรรณี-ประณีตวิทยาคม
+                    ศูนย์พัฒนานวัตกรรมดิจิทัล-ปัญญาประดิษฐ์<br>
+                    เพื่อการเกษตรและสิ่งแวดล้อม
                 </p>
             </div>
             <div class="footer-links">

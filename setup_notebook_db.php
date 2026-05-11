@@ -7,7 +7,7 @@ require_once 'db_connect.php';
 if ($db_notebook->count() == 0) {
     $db_notebook->insert([
         'title' => 'ข้อมูลทั่วไปของศูนย์ (General Info)',
-        'content' => 'ศูนย์พัฒนานวัตกรรมเกษตรดิจิทัล (RBRU-Praneet) ตั้งอยู่ที่อาคาร 36 คณะวิทยาศาสตร์ฯ มรภ.รำไพพรรณี มีเป้าหมายเพื่อพัฒนาทักษะ AI, IoT ให้กับเยาวชนและเกษตรกร',
+        'content' => 'AIDA xAI Center (RBRU-Praneet) ตั้งอยู่ที่อาคาร 36 คณะวิทยาศาสตร์ฯ มรภ.รำไพพรรณี มีเป้าหมายเพื่อพัฒนาทักษะ AI, IoT ให้กับเยาวชนและเกษตรกร',
         'type' => 'note',
         'tags' => ['general', 'location', 'rbru']
     ]);
